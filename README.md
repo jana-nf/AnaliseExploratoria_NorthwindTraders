@@ -1,4 +1,4 @@
-# 🚢 Offshore Logistics AI - Northwind Project 2026
+# 🚢 Offshore Logistics AI - Northwind Traders
 
 ![Status](https://img.shields.io/badge/Status-Finalizado-brightgreen)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
